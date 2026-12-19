@@ -45,6 +45,5 @@
 See the [evidence](evidence) folder: Chainlist, DNSChecker (RPC and main domain), Cantonscan stats, transfers and event detail, Rayls explorer and vault page.
 
 ## Write-up
-Medium article: ARTICLE_LINK
-
+Medium article: https://medium.com/@vigneshwaradla/what-are-the-alternatives-to-zksync-prividium-a400b31c5d64
 Author: [@vigneshwar_009](https://x.com/vigneshwar_009). Screens are my own. Canton price and burn tiles and vault APY were left out on purpose. Nothing was signed or sent.
